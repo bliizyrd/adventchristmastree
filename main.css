@@ -23,7 +23,7 @@ body {
  
 #treeImage {
     display: block;
-    width: 700px;
+    width: 500px;
     max-width: 80vw;
     height: auto;
 }
