@@ -50,3 +50,121 @@ body {
 #tree.placing .gift {
     pointer-events: none;
 }
+
+#picker {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 70px;
+    height: 70px;
+    transition: transform 0.2s;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker img:hover {
+    transform: scale(1.15);
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background-color: #e5f3e9;
+}
+
+dialog {
+    background-color: bisque;
+    color: brown;
+    border: 3px solid brown;
+    border-radius: 20px;
+    padding: 24px;
+    width: 400px;
+    max-width: 90vw;
+    max-width: 90vh;
+    font-family: Ubuntu, cursive;
+}
+
+dialog h2 {
+    margin-top: 0;
+    font-size: 26px;
+}
+
+button {
+    background-color: #245c36;
+    color: wheat;
+    border: 2px solid #245c36;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s;
+
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button.outline {
+    background-color: transparent;
+    color: brown;
+    border-color: brown;
+}
+
+.Reminder {
+    font-size: 13px;
+    opacity: 0.8;
+    margin: 16px 0;
+
+}
+
+#readBox {
+    text-align: center;
+
+}
+
+#readMessage {
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+.note {
+    font-size: 14px;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+#nameInput, #messageInput {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid brown;
+    border-radius: 8px;
+    background-color: floralwhite;
+    color: brown;
+    font-family: inherit;
+    font-size: 16px;
+
+}
+
+#messageInput {
+    resize: vertical;
+    min-height: 100px;
+
+}
+
+#picker {
+    margin-bottom: 20px;
+}

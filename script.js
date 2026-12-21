@@ -51,7 +51,7 @@ function showGift(gift) {
     tree.appendChild(image);
  
     giftCount = giftCount + 1;
-    count.textContent = "gifts: " + giftCount;
+    count.textContent = giftCount + " socks right now!";
 }
 
 notebook.on("child_added", function (snapshot) {
@@ -81,7 +81,7 @@ tree.addEventListener("click", function (event) {
     if (!placing) return;
 
     const box = tree.getBoundingClientRect();
-    tapX = Math.round((event.clientX - box.left) / box.height * 100);
+    tapX = Math.round((event.clientX - box.left) / box.width * 100);
     tapY = Math.round((event.clientY - box.top) / box.height * 100);
 
     stopPlacing();
